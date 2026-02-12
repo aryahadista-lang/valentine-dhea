@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhea Ayu Dhenata 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    background: white;
+    padding: 40px 50px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    position: relative;
+    z-index: 10;
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #ff6f91;
+    margin-bottom: 20px;
+}
+
+.photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    border: 4px solid #ff4d6d;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
+
+#yesBtn:hover {
+    transform: scale(1.1);
+}
+
+#noBtn {
+    background: #ccc;
+    color: black;
+    position: absolute;
+}
+
+.heart {
+    position: fixed;
+    color: #ff4d6d;
+    font-size: 22px;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    from { transform: translateY(-50px); opacity: 1; }
+    to { transform: translateY(100vh); opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+<audio autoplay loop>
+  <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Komiku/Its_Time_For_Adventure/Komiku_-_12_-_Friends.mp3">
+</audio>
+
+<div class="container">
+    <h1>💖 Dhea Ayu Dhenata 💖</h1>
+    <div class="subtitle">Will You Be My Valentine? 🥺💌</div>
+
+    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" class="photo">
+
+    <div class="buttons">
+        <button id="yesBtn">YES 💘</button>
+        <button id="noBtn">ARE YOU SURE 😏</button>
+    </div>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 140);
+    const y = Math.random() * (window.innerHeight - 80);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+
+document.getElementById("yesBtn").addEventListener("click", () => {
+    document.body.innerHTML = `
+        <div style="color:white;text-align:center;">
+            <h1 style="font-size:36px;">💕 YAY DHEA AYU DHENATA 💕</h1>
+            <h2>You're officially MY VALENTINE 😘💖</h2>
+            <p style="font-size:18px;">
+                Thank you for choosing me 💞<br>
+                I promise to make you smile every day 🥰<br><br>
+                I LOVE YOU SO MUCH 💘
+            </p>
+        </div>
+    `;
+});
+
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 5000);
+}, 250);
+</script>
+
+</body>
+</html>
